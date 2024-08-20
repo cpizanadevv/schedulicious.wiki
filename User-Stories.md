@@ -59,20 +59,7 @@
     * When I'm on the /recipes/ page:
         * I can click "Delete" to permanently remove a recipe I have posted.
             * So that I can remove recipes that I no longer wish to keep.
-# Grocery Lists
-## View Grocery List
-* As a logged-in user, I want to view my grocery list.
 
-    * When I'm on the /grocery-list page:
-        * I can see all items on my grocery list.
-            * So that I can keep track of what I need to buy.
-## Edit Grocery List
-* As a logged-in user, I want to edit my grocery list.
-
-    * When I'm on the /grocery-list page:
-        * I can add, modify, or remove items from the list.
-        * The items will appear categorized.
-            * So that my grocery list remains current and organized.
 # Schedule
 ## View Schedule
 * As a logged-in user, I want to view my meal schedule.
@@ -106,6 +93,20 @@
 page:
         * I can input and list ingredients for my recipes.
             * So that my recipes are complete and accurate.
+# Grocery Lists
+## View Grocery List
+* As a logged-in user, I want to view my grocery list.
+
+    * When I'm on the /grocery-list page:
+        * I can see all items on my grocery list.
+            * So that I can keep track of what I need to buy.
+## Edit Grocery List
+* As a logged-in user, I want to edit my grocery list.
+
+    * When I'm on the /grocery-list page:
+        * I can add, modify, or remove items from the list.
+        * The items will appear categorized.
+            * So that my grocery list remains current and organized.
 ## Search Ingredients
 * As a logged-in user, I want to search for ingredients and use auto-complete.
 
