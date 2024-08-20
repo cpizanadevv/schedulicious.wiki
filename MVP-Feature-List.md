@@ -1,10 +1,10 @@
 # MVP Feature List
 ## 1. Recipes
 * Logged-in users can create, view, edit, and delete their recipes
-## 2. Grocery Lists
-* Logged-in users can view, edit, remove items in their grocery list
-## 3. Schedule
+## 2. Schedule
 * Logged-in users can view, add, edit, and remove meals/recipes from their schedule.
+## 3. Grocery Lists
+* Logged-in users can view, edit, remove items in their grocery list
 ## 4. Ingredients
 * Logged-in users can add or remove ingredients to recipes they create.
 ## 5. Favorite
