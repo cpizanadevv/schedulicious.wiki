@@ -53,13 +53,39 @@
     * When I'm on the /recipes/ page:
         * I can click "Edit" to make changes to my recipes.
             * So that I can update any errors or make improvements to my recipes.
+* As a logged-in user, I want to be able to edit recipes that I have favorited.
+** So that I can better tailor it to my dietary needs.
 ## Delete Recipes
 * As a logged-in user, I want to be able to delete my recipes.
 
     * When I'm on the /recipes/ page:
         * I can click "Delete" to permanently remove a recipe I have posted.
             * So that I can remove recipes that I no longer wish to keep.
+# Comments
+## Create Comments
+* As a logged-in user, I want to post comments on recipes.
 
+    * When I'm on a recipe page:
+        * I can write and submit a comment.
+            * So that I can share my feedback or thoughts about the recipe.
+## View Comments
+* As a logged-in or logged-out user, I want to view comments on recipes.
+
+    * When I'm on a recipe page:
+        * I can read comments from other users.
+            * So that I can engage with the community and see their feedback.
+## Edit Comments
+* As a logged-in user, I want to edit my comments.
+
+    * When I'm on a recipe page:
+        * I can click "Edit" to modify my comments.
+            * So that I can correct any errors or update my feedback.
+## Delete Comments
+* As a logged-in user, I want to delete my comments.
+
+    * When I'm on a recipe page:
+        * I can click "Delete" to remove my comments.
+            * So that I can remove comments that are no longer relevant.
 # Schedule
 ## View Schedule
 * As a logged-in user, I want to view my meal schedule.
@@ -73,12 +99,6 @@
     * When I'm on the /schedule page:
         * I can select meals or recipes and add them to specific dates.
             * So that I can plan my meals in advance.
-## Edit Schedule
-* As a logged-in user, I want to edit my meal schedule.
-
-    * When I'm on the /schedule page:
-        * I can update or rearrange scheduled meals.
-            * So that I can adjust my meal plans as needed.
 ## Remove from Schedule
 * As a logged-in user, I want to remove meals from my schedule.
 
@@ -145,31 +165,7 @@ page:
     * When I'm on the /favorites page:
         * I can see all recipes I have favorited.
             * So that I can easily access them.
-# Comments
-## Create Comments
-* As a logged-in user, I want to post comments on recipes.
 
-    * When I'm on a recipe page:
-        * I can write and submit a comment.
-            * So that I can share my feedback or thoughts about the recipe.
-## View Comments
-* As a logged-in or logged-out user, I want to view comments on recipes.
-
-    * When I'm on a recipe page:
-        * I can read comments from other users.
-            * So that I can engage with the community and see their feedback.
-## Edit Comments
-* As a logged-in user, I want to edit my comments.
-
-    * When I'm on a recipe page:
-        * I can click "Edit" to modify my comments.
-            * So that I can correct any errors or update my feedback.
-## Delete Comments
-* As a logged-in user, I want to delete my comments.
-
-    * When I'm on a recipe page:
-        * I can click "Delete" to remove my comments.
-            * So that I can remove comments that are no longer relevant.
 # Search
 ## Search Recipes
 * As a logged-in user, I want to search for recipes.
