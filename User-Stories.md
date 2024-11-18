@@ -138,7 +138,7 @@ page:
 * As a logged-in user, I want to tag my recipes with relevant keywords.
 
     * When I'm creating or editing a recipe:
-        * I can add tags to categorize my recipes.
+        * I can add tags to categorize my recipes by pressing enter after each tag.
             * So that they are easier to search and organize.
 ## Filter by Tags
 * As a logged-in user, I want to filter recipes by tags.
